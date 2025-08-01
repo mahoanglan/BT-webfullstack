@@ -11,8 +11,75 @@
 <!-- HEADER MENU -->
 <header class="header">
     <nav class="navbar">
-        <ul>
-            <li>GIÀY SNEAKER</li>
+        <ul class="menu">
+            <!-- GIÀY SNEAKER -->
+            <li class="menu-item has-dropdown">
+                GIÀY SNEAKER
+                <div class="dropdown">
+                    <div class="dropdown-column">
+                        <h4>GIÀY NIKE</h4>
+                        <a href="#">Air Force 1</a>
+                        <a href="#">Air Force 1 Shadow</a>
+                        <a href="#">Air Max 1</a>
+                        <a href="#">Air Max 90</a>
+                        <a href="#">Dunk Low</a>
+                        <a href="#">SB Dunk</a>
+                        <a href="#">Blazers Mid</a>
+                        <a href="#">Cortez</a>
+                    </div>
+                    <div class="dropdown-column">
+                        <h4>GIÀY ADIDAS</h4>
+                        <a href="#">adidas Samba</a>
+                        <a href="#">adidas Gazelle</a>
+                        <a href="#">adidas Campus</a>
+                        <a href="#">adidas Superstar</a>
+                        <a href="#">adidas Stansmith</a>
+                        <a href="#">adidas NMD</a>
+                        <a href="#">adidas Forum</a>
+                        <a href="#">adiFom</a>
+                        <a href="#">Ultraboost</a>
+                    </div>
+                    <div class="dropdown-column">
+                        <h4>GIÀY NEW BALANCE</h4>
+                        <a href="#">NB1906R</a>
+                        <a href="#">NB530</a>
+                        <a href="#">NB550</a>
+                        <a href="#">NB574</a>
+                        <a href="#">NB990</a>
+                        <a href="#">NB991</a>
+                        <a href="#">NB2002R</a>
+                        <a href="#">NB9060</a>
+                    </div>
+                    <div class="dropdown-column">
+                        <h4>GIÀY PUMA</h4>
+                        <a href="#">Puma RS X</a>
+                        <a href="#">Puma Thunder</a>
+                        <a href="#">Puma Suede</a>
+                        <a href="#">Puma Basket</a>
+                        <a href="#">Puma Muse</a>
+                    </div>
+                    <div class="dropdown-column">
+                        <h4>GIÀY REEBOK</h4>
+                        <a href="#">Reebok Club C</a>
+                        <a href="#">Reebok Instapump</a>
+                        <a href="#">Reebok Classic</a>
+                    </div>
+                    <div class="dropdown-column">
+                        <h4>GIÀY ASICS</h4>
+                        <a href="#">Asics Gel 3</a>
+                        <a href="#">Asics Tennis</a>
+                        <a href="#">Asics Court</a>
+                        <a href="#">Asics Nimbus</a>
+                    </div>
+                    <div class="dropdown-column">
+                        <h4>GIÀY ONITSUKA TIGER</h4>
+                        <a href="#">Mexico 66</a>
+                        <a href="#">Serrano SL</a>
+                    </div>
+                </div>
+            </li>
+
+            <!-- Các menu khác -->
             <li>JORDAN</li>
             <li>YEEZY</li>
             <li>PICKLEBALL</li>
@@ -23,6 +90,8 @@
         </ul>
     </nav>
 </header>
+
+
 
 <!-- FILTER + SORT BAR -->
 <div class="top-bar">
@@ -309,6 +378,22 @@
     </div>
 </footer>
 
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const menuItem = document.querySelector(".has-dropdown");
+    const dropdown = document.querySelector(".dropdown");
+
+    menuItem.addEventListener("click", function(e) {
+        e.stopPropagation();
+        dropdown.classList.toggle("show");
+    });
+
+    // Đóng khi click ngoài menu
+    document.addEventListener("click", function() {
+        dropdown.classList.remove("show");
+    });
+});
+</script>
 
 </body>
 </html>

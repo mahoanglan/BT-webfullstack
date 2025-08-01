@@ -290,3 +290,129 @@ input:checked + .slider:before {
     background-color: #000;
     color: #fff;
 }
+/* Header Menu */
+.header {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  position: relative;
+  z-index: 1000;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  padding: 15px 0;
+  margin: 0;
+}
+
+.menu-item {
+  position: relative;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.menu-item i {
+  margin-left: 5px;
+  font-size: 12px;
+}
+
+/* Menu chính */
+.navbar {
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+    position: relative;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    padding: 15px 0;
+    margin: 0;
+    list-style: none;
+}
+
+.menu-item {
+    position: relative;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    padding: 10px;
+}
+
+/* Menu chính */
+.navbar {
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+    position: relative;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    padding: 15px 0;
+    margin: 0;
+    list-style: none;
+}
+
+.menu-item {
+    position: relative;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    padding: 10px;
+}
+
+/* Dropdown mặc định ẩn */
+.dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #fff;
+    width: 1000px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    padding: 20px;
+    border-radius: 8px;
+    z-index: 999;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* Khi hover vào menu-item thì dropdown hiện */
+.has-dropdown:hover .dropdown {
+    display: grid;
+}
+
+/* Dropdown column */
+.dropdown-column h4 {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 5px;
+}
+
+.dropdown-column a {
+    display: block;
+    font-size: 13px;
+    color: #333;
+    padding: 6px 0;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.dropdown-column a:hover {
+    color: #e53935;
+}
